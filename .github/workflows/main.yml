@@ -53,6 +53,11 @@ jobs:
     - name: Run tests
       run: |
         pytest
+          - name: Start Django
+          
+      run: |
+        cd directorydata_service
+        python manage.py runserver --noreload &
 
   analyze:
     needs: build
